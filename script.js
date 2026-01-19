@@ -12,8 +12,9 @@ function zmien() {
     if (!stan) {
         document.body.bgColor = "lightblue";
     } else {
-        document.body.bgColor = "red";
+        document.body.bgColor = "white";
     }
 
     stan = !stan;
 }
+
